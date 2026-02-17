@@ -1,0 +1,11 @@
+-- database: ./test.db
+
+CREATE TABLE books (
+    bookid INTEGER PRIMARY KEY,
+    title TEXT,
+    author TEXT,
+    year INTEGER
+);
+INSERT INTO books (title, author, year) VALUES ('Book One', 'Author A', 2020);
+INSERT INTO books (title, author, year) VALUES ('Book Two', 'Author B', 2022);
+SELECT * FROM books;
